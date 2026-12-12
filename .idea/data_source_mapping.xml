@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/flask_app/web.py" value="7806b388-8c87-47f1-8c0f-c3e4392aefa1" />
+    <file url="file://$PROJECT_DIR$/scripts/add_indexes.py" value="7806b388-8c87-47f1-8c0f-c3e4392aefa1" />
+    <file url="file://$PROJECT_DIR$/scripts/filter_data.py" value="7806b388-8c87-47f1-8c0f-c3e4392aefa1" />
+    <file url="file://$PROJECT_DIR$/scripts/group_by_stats.py" value="7806b388-8c87-47f1-8c0f-c3e4392aefa1" />
+    <file url="file://$PROJECT_DIR$/scripts/order_service.py" value="7806b388-8c87-47f1-8c0f-c3e4392aefa1" />
+    <file url="file://$PROJECT_DIR$/scripts/perf_bench.py" value="7806b388-8c87-47f1-8c0f-c3e4392aefa1" />
+    <file url="file://$PROJECT_DIR$/scripts/reports.py" value="7806b388-8c87-47f1-8c0f-c3e4392aefa1" />
+    <file url="file://$PROJECT_DIR$/scripts/reports2.py" value="7806b388-8c87-47f1-8c0f-c3e4392aefa1" />
+    <file url="file://$PROJECT_DIR$/scripts/security_setup.py" value="7806b388-8c87-47f1-8c0f-c3e4392aefa1" />
+    <file url="file://$PROJECT_DIR$/scripts/seed.py" value="7806b388-8c87-47f1-8c0f-c3e4392aefa1" />
+    <file url="file://$PROJECT_DIR$/scripts/select_all.py" value="7806b388-8c87-47f1-8c0f-c3e4392aefa1" />
+    <file url="file://$PROJECT_DIR$/scripts/test_triggers.py" value="7806b388-8c87-47f1-8c0f-c3e4392aefa1" />
+    <file url="file://$PROJECT_DIR$/sql/procedures.sql" value="7806b388-8c87-47f1-8c0f-c3e4392aefa1" />
+    <file url="file://$PROJECT_DIR$/sql/schema.sql" value="7806b388-8c87-47f1-8c0f-c3e4392aefa1" />
+    <file url="file://$PROJECT_DIR$/sql/triggers.sql" value="7806b388-8c87-47f1-8c0f-c3e4392aefa1" />
+  </component>
+</project>

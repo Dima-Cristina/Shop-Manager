@@ -1,0 +1,525 @@
+{
+  "stoc minim": 25,
+  "results": [
+    {
+      "id": 36,
+      "nume": "A Thornton Ltd",
+      "stoc": 102
+    },
+    {
+      "id": 111,
+      "nume": "Accept Moyer and Sons",
+      "stoc": 81
+    },
+    {
+      "id": 98,
+      "nume": "Agency Alvarez LLC",
+      "stoc": 190
+    },
+    {
+      "id": 24,
+      "nume": "Any Wright, Oliver and Garrett",
+      "stoc": 44
+    },
+    {
+      "id": 9,
+      "nume": "Apply Lamb, Gill and Anderson",
+      "stoc": 107
+    },
+    {
+      "id": 19,
+      "nume": "Audience Mills PLC",
+      "stoc": 159
+    },
+    {
+      "id": 62,
+      "nume": "Authority Fernandez, Johnson and Davis",
+      "stoc": 180
+    },
+    {
+      "id": 108,
+      "nume": "Bar Clark Inc",
+      "stoc": 134
+    },
+    {
+      "id": 113,
+      "nume": "Between Walker-Hooper",
+      "stoc": 109
+    },
+    {
+      "id": 68,
+      "nume": "Born Walters-Herrera",
+      "stoc": 144
+    },
+    {
+      "id": 120,
+      "nume": "Building Johnson-Anderson",
+      "stoc": 99
+    },
+    {
+      "id": 105,
+      "nume": "Candidate Silva-Henderson",
+      "stoc": 84
+    },
+    {
+      "id": 115,
+      "nume": "Case Romero, Juarez and Zimmerman",
+      "stoc": 126
+    },
+    {
+      "id": 51,
+      "nume": "Catch Boyd LLC",
+      "stoc": 128
+    },
+    {
+      "id": 25,
+      "nume": "Check Black Ltd",
+      "stoc": 75
+    },
+    {
+      "id": 34,
+      "nume": "Clear Chang Inc",
+      "stoc": 176
+    },
+    {
+      "id": 10,
+      "nume": "Common Keller-Myers",
+      "stoc": 80
+    },
+    {
+      "id": 65,
+      "nume": "Community Rodriguez-Dawson",
+      "stoc": 174
+    },
+    {
+      "id": 72,
+      "nume": "Compare Henderson, Klein and Bishop",
+      "stoc": 36
+    },
+    {
+      "id": 114,
+      "nume": "Conference Bowen, Gill and Flores",
+      "stoc": 159
+    },
+    {
+      "id": 12,
+      "nume": "Court Robinson-Robertson",
+      "stoc": 135
+    },
+    {
+      "id": 86,
+      "nume": "Cover Fisher-Evans",
+      "stoc": 90
+    },
+    {
+      "id": 64,
+      "nume": "Cut Torres-Davila",
+      "stoc": 72
+    },
+    {
+      "id": 82,
+      "nume": "Decide Brown-Spencer",
+      "stoc": 104
+    },
+    {
+      "id": 109,
+      "nume": "Development Woods and Sons",
+      "stoc": 127
+    },
+    {
+      "id": 90,
+      "nume": "Down White, Sims and Owens",
+      "stoc": 167
+    },
+    {
+      "id": 59,
+      "nume": "East Perez, Arnold and Carlson",
+      "stoc": 187
+    },
+    {
+      "id": 45,
+      "nume": "Either Carter, Gordon and Brown",
+      "stoc": 158
+    },
+    {
+      "id": 23,
+      "nume": "Enjoy Alvarez-Wilson",
+      "stoc": 84
+    },
+    {
+      "id": 103,
+      "nume": "Even Cortez-Padilla",
+      "stoc": 84
+    },
+    {
+      "id": 119,
+      "nume": "Even Wilson, Meyer and Osborne",
+      "stoc": 33
+    },
+    {
+      "id": 33,
+      "nume": "Everything Chang LLC",
+      "stoc": 132
+    },
+    {
+      "id": 55,
+      "nume": "Find Dean PLC",
+      "stoc": 134
+    },
+    {
+      "id": 53,
+      "nume": "Fire Burton, Cook and Smith",
+      "stoc": 117
+    },
+    {
+      "id": 66,
+      "nume": "Food Smith and Sons",
+      "stoc": 60
+    },
+    {
+      "id": 96,
+      "nume": "Hair Garza-Turner",
+      "stoc": 94
+    },
+    {
+      "id": 61,
+      "nume": "Hand Smith, Richmond and Levy",
+      "stoc": 143
+    },
+    {
+      "id": 37,
+      "nume": "Hard Prince Ltd",
+      "stoc": 181
+    },
+    {
+      "id": 7,
+      "nume": "Heavy Griffin-David",
+      "stoc": 72
+    },
+    {
+      "id": 31,
+      "nume": "How Gutierrez LLC",
+      "stoc": 78
+    },
+    {
+      "id": 56,
+      "nume": "However Lutz Inc",
+      "stoc": 25
+    },
+    {
+      "id": 92,
+      "nume": "Increase Pacheco LLC",
+      "stoc": 136
+    },
+    {
+      "id": 49,
+      "nume": "Interview Perez PLC",
+      "stoc": 113
+    },
+    {
+      "id": 85,
+      "nume": "Land Camacho and Sons",
+      "stoc": 36
+    },
+    {
+      "id": 32,
+      "nume": "Language Bradley, Smith and Bowen",
+      "stoc": 45
+    },
+    {
+      "id": 63,
+      "nume": "Language Knapp Inc",
+      "stoc": 191
+    },
+    {
+      "id": 112,
+      "nume": "Law Reid LLC",
+      "stoc": 113
+    },
+    {
+      "id": 2,
+      "nume": "Likely Phelps-Lopez",
+      "stoc": 164
+    },
+    {
+      "id": 97,
+      "nume": "Majority Garrett-Mcgee",
+      "stoc": 46
+    },
+    {
+      "id": 13,
+      "nume": "Media Guerrero, Chapman and Smith",
+      "stoc": 100
+    },
+    {
+      "id": 46,
+      "nume": "Military Barton-Stevens",
+      "stoc": 108
+    },
+    {
+      "id": 75,
+      "nume": "Minute Moreno-Waters",
+      "stoc": 91
+    },
+    {
+      "id": 57,
+      "nume": "Money Mullen, Collins and Phillips",
+      "stoc": 61
+    },
+    {
+      "id": 67,
+      "nume": "Mouth Orozco-Obrien",
+      "stoc": 91
+    },
+    {
+      "id": 87,
+      "nume": "Move Adkins PLC",
+      "stoc": 169
+    },
+    {
+      "id": 107,
+      "nume": "Move Craig-Hall",
+      "stoc": 169
+    },
+    {
+      "id": 40,
+      "nume": "Movement Rivera, Case and Decker",
+      "stoc": 157
+    },
+    {
+      "id": 17,
+      "nume": "National Chen Ltd",
+      "stoc": 156
+    },
+    {
+      "id": 6,
+      "nume": "Natural Burns Ltd",
+      "stoc": 123
+    },
+    {
+      "id": 116,
+      "nume": "Nature Ross-Mcbride",
+      "stoc": 37
+    },
+    {
+      "id": 106,
+      "nume": "No Parker-Edwards",
+      "stoc": 163
+    },
+    {
+      "id": 21,
+      "nume": "Note Jennings, Graham and Sanders",
+      "stoc": 64
+    },
+    {
+      "id": 71,
+      "nume": "Ok Walker, Wu and Williams",
+      "stoc": 48
+    },
+    {
+      "id": 60,
+      "nume": "Once Mclaughlin, Wilson and Barber",
+      "stoc": 110
+    },
+    {
+      "id": 91,
+      "nume": "Onto Brock, Zimmerman and Palmer",
+      "stoc": 143
+    },
+    {
+      "id": 70,
+      "nume": "Over Johnson, Mercado and Harris",
+      "stoc": 125
+    },
+    {
+      "id": 84,
+      "nume": "Past Chavez PLC",
+      "stoc": 120
+    },
+    {
+      "id": 73,
+      "nume": "Play Guzman Group",
+      "stoc": 31
+    },
+    {
+      "id": 22,
+      "nume": "Possible Peterson-Edwards",
+      "stoc": 64
+    },
+    {
+      "id": 29,
+      "nume": "Practice Anderson-Rodriguez",
+      "stoc": 172
+    },
+    {
+      "id": 93,
+      "nume": "Practice Johnson-Stewart",
+      "stoc": 123
+    },
+    {
+      "id": 50,
+      "nume": "Pressure Adams Group",
+      "stoc": 86
+    },
+    {
+      "id": 38,
+      "nume": "Prevent Gonzales-Singleton",
+      "stoc": 66
+    },
+    {
+      "id": 69,
+      "nume": "Respond Wade Inc",
+      "stoc": 131
+    },
+    {
+      "id": 41,
+      "nume": "Responsibility Bowen-Taylor",
+      "stoc": 68
+    },
+    {
+      "id": 18,
+      "nume": "Seem Phillips and Sons",
+      "stoc": 32
+    },
+    {
+      "id": 4,
+      "nume": "Sell Miller-Bennett",
+      "stoc": 198
+    },
+    {
+      "id": 48,
+      "nume": "Send Russell-Miller",
+      "stoc": 191
+    },
+    {
+      "id": 88,
+      "nume": "Side Williams Group",
+      "stoc": 163
+    },
+    {
+      "id": 16,
+      "nume": "Size Butler-Miller",
+      "stoc": 139
+    },
+    {
+      "id": 110,
+      "nume": "Social Roberts, Jacobs and Farrell",
+      "stoc": 101
+    },
+    {
+      "id": 35,
+      "nume": "Society Miller-Doyle",
+      "stoc": 176
+    },
+    {
+      "id": 101,
+      "nume": "Soon Bryant, Wilson and Marshall",
+      "stoc": 108
+    },
+    {
+      "id": 99,
+      "nume": "Sport Villa-Rice",
+      "stoc": 29
+    },
+    {
+      "id": 79,
+      "nume": "Star Jones-Watts",
+      "stoc": 102
+    },
+    {
+      "id": 26,
+      "nume": "State Hill, Hale and Hays",
+      "stoc": 34
+    },
+    {
+      "id": 77,
+      "nume": "Statement Gross-Buckley",
+      "stoc": 96
+    },
+    {
+      "id": 47,
+      "nume": "Station Parks, Rivera and Lawson",
+      "stoc": 51
+    },
+    {
+      "id": 39,
+      "nume": "Story Parrish, Carter and Barker",
+      "stoc": 132
+    },
+    {
+      "id": 3,
+      "nume": "Subject Coleman-Watson",
+      "stoc": 84
+    },
+    {
+      "id": 8,
+      "nume": "Suddenly Carey-Combs",
+      "stoc": 32
+    },
+    {
+      "id": 54,
+      "nume": "Take Johnson PLC",
+      "stoc": 105
+    },
+    {
+      "id": 11,
+      "nume": "Tell Dawson, Joseph and Rios",
+      "stoc": 36
+    },
+    {
+      "id": 1,
+      "nume": "Though Ford and Sons",
+      "stoc": 60
+    },
+    {
+      "id": 28,
+      "nume": "Time Brooks, Jones and Martin",
+      "stoc": 199
+    },
+    {
+      "id": 100,
+      "nume": "Time Garcia LLC",
+      "stoc": 181
+    },
+    {
+      "id": 94,
+      "nume": "Until Miller-Lee",
+      "stoc": 132
+    },
+    {
+      "id": 102,
+      "nume": "Usually Martinez Ltd",
+      "stoc": 43
+    },
+    {
+      "id": 80,
+      "nume": "Wall Underwood, Lopez and Santos",
+      "stoc": 79
+    },
+    {
+      "id": 44,
+      "nume": "What Bush-Sampson",
+      "stoc": 177
+    },
+    {
+      "id": 42,
+      "nume": "Whatever Reid LLC",
+      "stoc": 112
+    },
+    {
+      "id": 14,
+      "nume": "When Benjamin Inc",
+      "stoc": 143
+    },
+    {
+      "id": 95,
+      "nume": "Win Le-Lang",
+      "stoc": 93
+    },
+    {
+      "id": 20,
+      "nume": "Worry Joseph-Smith",
+      "stoc": 103
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+=== ANALIZA PERFORMANTA SQL (BEFORE vs AFTER) ===
+
+Rulari per query: 50
+
+Query: Users by username (BEFORE) -> AVG: 3.66 ms
+Query: Products by name (BEFORE) -> AVG: 2.99 ms
+------------------------------
+Query: Users by username (AFTER) -> AVG: 3.16 ms | Improvement: 13.6%
+Query: Products by name (AFTER) -> AVG: 4.02 ms | Improvement: -34.8%
